@@ -1,1 +1,1 @@
-# FUTURE_DS_01
+This project focuses on analyzing e-commerce sales data to identify best-selling products, sales trends, and high-revenue product categories using Power BI. The goal is to transform raw transactional data into meaningful business insights that can support data-driven decision-making.The dataset is cleaned, modeled, and visualized to understand customer purchasing behavior, revenue contribution, and performance patterns over time.# FUTURE_DS_01
